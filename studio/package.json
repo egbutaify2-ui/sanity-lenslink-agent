@@ -9,13 +9,13 @@
     "deploy": "sanity deploy"
   },
   "dependencies": {
-    "react": "^19.2.2",
-    "react-dom": "^19.2.2",
-    "sanity": "^6.16.0",
-    "styled-components": "^6.5.3"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.25.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@types/react": "^19.1.13",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.9",
     "typescript": "^5.9.2"
   }
